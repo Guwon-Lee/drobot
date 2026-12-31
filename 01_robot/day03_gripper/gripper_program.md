@@ -43,11 +43,6 @@ bit : 0 / 1, 2가지,off / on
 11 : Board Marker Grasp 
 
 
-
-#키보드 용어
-
-
-
 Grip_All
 
 #0 -> 00 : Release
