@@ -4,7 +4,7 @@
 로봇이 없어도 파일을 열어 읽을 수 있고, DRL(`*.drl`)은 **DART-Studio 오프라인 프로젝트**에 넣어 문법을 미리 확인할 수 있습니다.
 
 | 폴더 | Day | 내용 |
-| :--- | :---: | :--- |
+| :--- | :---: | :---: |
 | `day02_coordinate/` | 2 | `coordinate_record.md` — Payload·TCP·User 좌표 기록표 |
 | `day03_gripper/` | 3 | `gripper_setup.md`, `io_map.md`, `io_interlock_pseudo.md` |
 | `day04_motion/` | 4 | `cycle_time_log.md` — 사이클 타임 비교표·Pallet 3×3 메모 |
